@@ -16,7 +16,7 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 ***
 ### _Diagrama de clases_:
 
-
+![Diagrama de clases UML - Crazy Breakout](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Diagrama%20de%20clases%20(1).png)
 ***
 
 
@@ -33,4 +33,10 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 1. El builder CMake no incluye a la biblioteca de interfaz grafica SFML
 2. Al ejecutar el codigo, hay muchos errores por referencias sin definir (?)
 3. La bola no se mueve a menos que se mueva el mouse
+
+***
+### _Autores_:
+
+* Eduardo Bolívar Minguet - 2020158103
+* Juan Daniel Rodriguez 
 
