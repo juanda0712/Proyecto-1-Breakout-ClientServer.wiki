@@ -22,10 +22,14 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 
 ### _Estructuras de datos desarrolladas_:
 
+* **Arreglo**: Se hizo un arreglo de bloques.
 
 ***
 ### _Algoritmos desarrollados_:
 
+* **initBlock()**: Recorre un arreglo de bloques para asignar sus atributos individuales.
+* **Busqueda binaria**: Se implementara busqueda binaria para encontrar el bloque con el cual la bola colisiono.
+* ****
 
 ***
 ### _Problemas encontrados_:
@@ -33,10 +37,13 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 1. El builder CMake no incluye a la biblioteca de interfaz grafica SFML
 2. Al ejecutar el codigo, hay muchos errores por referencias sin definir (?)
 3. La bola no se mueve a menos que se mueva el mouse
+4. El puntaje no se muestra en pantalla
+5. El movimiento de la bola bloquea el resto de la ejecucion del programa (pensar en el uso hilos)
+6. No se puede cargar una imagen de fondo porque no se detecta (?)
 
 ***
 ### _Autores_:
 
 * Eduardo Bolívar Minguet - 2020158103
-* Juan Daniel Rodriguez 
+* Juan Rodriguez Montero - 2020426163 
 
