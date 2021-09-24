@@ -8,7 +8,15 @@ El juego Breakout consiste destruir bloques en la parte superior de la pantalla 
 
 El juego deberá ejecutarse en una lógica de cliente-servidor por medio de un Socket Server. El servidor manejará la lógica dentro del juego, mientras que cada cliente sera una pantalla, una barra y un set de bloques por destruir. 
 
-Se deberán implementar diferentes tipos de bloques que otorguen distintas cantidades de puntos al ser destruidos por las bolas del jugador. El juego se gana cuando ya no queden bloques por destruir, y se pierde cuando el jugador pierda todas las bolas. 
+Se deberán implementar diferentes tipos de bloques que otorguen distintas cantidades de puntos al ser destruidos por las bolas del jugador. Entre los diferentes tipos de bloque se encuentran: 
+* El bloque común: de color verde y otorga 10 puntos.
+* El bloque doble: de color azul y otorga 15 puntos.
+* El bloque triple: de color rojo y otorga 20 puntos.
+* El bloque profundo: de color negro y otorga un punto de profundidad.
+* El bloque interno: de color amarillo y otorga 30 puntos si se destruye con un punto de profundidad.
+* El bloque sorpresa: de color blanco y configura al jugador de forma sorpresa.
+
+En pantalla habrá 60 bloques que deben ser destruidos por el jugador, siempre distribuidos de forma uniforme. El jugador posee dos oportunidades para dejar caer la bola y seguir jugando, sin embargo, si se le cae por tercera vez, la ventana se cierra y el juego habrá finalizado.  
 
 Se hará uso de una página de Jira para realizar las gestiones del proyecto. [LINK A JIRA](https://proyecto1datos2.atlassian.net/jira/software/projects/P1D/boards/1)
 
@@ -22,14 +30,12 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 
 ### _Estructuras de datos desarrolladas_:
 
-* **Arreglo**: Se hizo un arreglo de bloques.
+* **Arreglo**: Se implementó un arreglo que contiene punteros hacia objetos Block (Bloque). Al iniciar el juego, se asigna la variable y cada posición del arreglo contiene un puntero hacia un bloque específico, esto para poder manejarlo individualmente en casos como colisión, eliminación y obtención de los puntos correspondientes. 
 
 ***
 ### _Algoritmos desarrollados_:
 
 * **initBlock()**: Recorre un arreglo de bloques para asignar sus atributos individuales.
-* **Busqueda binaria**: Se implementara busqueda binaria para encontrar el bloque con el cual la bola colisiono.
-* ****
 
 ***
 ### _Problemas encontrados_:
