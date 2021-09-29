@@ -38,6 +38,7 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 ### _Algoritmos desarrollados_:
 
 * **initBlock()**: Recorre un arreglo de bloques para asignar sus atributos individuales.
+* **Algoritmo de búsqueda secuencial**: Recorre el arreglo de bloques desde la primera posición hasta encontrar el bloque que golpeo la bola para poder eliminarlo.
 
 ***
 ### _Problemas encontrados_:
