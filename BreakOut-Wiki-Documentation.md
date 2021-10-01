@@ -46,7 +46,7 @@ A continuación se muestra el código del uso de struct:
 * **Algoritmo de búsqueda secuencial**: Recorre el arreglo de bloques desde la primera posición hasta encontrar el bloque que golpeo la bola para poder eliminarlo, la identificación del bloque a eliminar lo hace mediante un atributo booleano alive, que si esta en false se debe eliminar el bloque. La búsqueda secuencial fue necesaria porque el juego no ocupa buscar un bloque específico, sino que necesita revisar cada uno de los bloques en el arreglo para encontrar el que hizo impacto con la bola. 
 
 A continuación se adjunta imagen de la búsqueda secuencial utilizando for:
-
+![Búsqueda secuencial](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Captura%20de%20pantalla%20de%202021-09-30%2020-18-03.png)
 
 ***
 ### _Problemas encontrados_:
