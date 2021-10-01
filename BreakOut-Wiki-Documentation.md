@@ -33,6 +33,7 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 * **Arreglo**: Se implementó un arreglo que contiene punteros hacia objetos Block (Bloque). Al iniciar el juego, se asigna la variable y cada posición del arreglo contiene un puntero hacia un bloque específico, esto para poder manejarlo individualmente en casos como colisión, eliminación y obtención de los puntos correspondientes. El arreglo es fijo, los bloques al "eliminarse" no se eliminan del arreglo, sino que su color se torna "transparente" y dejan de verse en pantalla.
 
 A continuación se muestra el código de la declaración y asignación de cada posición del arreglo:
+![Arreglo - declaración](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Captura%20de%20pantalla%20de%202021-09-30%2020-18-51.png)
 
 * **Registro (struct)**: Se implemento un struct "dataSocket" con dos tipos de datos, uno de tipo entero para el descriptor y otro de tipo sockaddr para la información del socket. Este registro lo utiliza el socket server para almacenar el descriptor y la información del socket como el tipo de conexión, la direccion ip y el puerto de conexion al server.
 
