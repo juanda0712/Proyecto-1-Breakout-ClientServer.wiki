@@ -39,7 +39,7 @@ A continuación se muestra el código de la declaración y asignación de cada p
 * **Registro (struct)**: Se implemento un struct "dataSocket" con dos tipos de datos, uno de tipo entero para el descriptor y otro de tipo sockaddr para la información del socket. Este registro lo utiliza el socket server para almacenar el descriptor y la información del socket como el tipo de conexión, la direccion ip y el puerto de conexion al server.
 
 A continuación se muestra el código del uso de struct:
-
+![Struct](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Captura%20de%20pantalla%20de%202021-09-30%2020-26-14.png)
 
 
 ***
