@@ -30,15 +30,23 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 
 ### _Estructuras de datos desarrolladas_:
 
-* **Arreglo**: Se implementó un arreglo que contiene punteros hacia objetos Block (Bloque). Al iniciar el juego, se asigna la variable y cada posición del arreglo contiene un puntero hacia un bloque específico, esto para poder manejarlo individualmente en casos como colisión, eliminación y obtención de los puntos correspondientes. 
+* **Arreglo**: Se implementó un arreglo que contiene punteros hacia objetos Block (Bloque). Al iniciar el juego, se asigna la variable y cada posición del arreglo contiene un puntero hacia un bloque específico, esto para poder manejarlo individualmente en casos como colisión, eliminación y obtención de los puntos correspondientes. El arreglo es fijo, los bloques al "eliminarse" no se eliminan del arreglo, sino que su color se torna "transparente" y dejan de verse en pantalla.
+
+A continuación se muestra el código de la declaración y asignación de cada posición del arreglo:
 
 * **Registro (struct)**: Se implemento un struct "dataSocket" con dos tipos de datos, uno de tipo entero para el descriptor y otro de tipo sockaddr para la información del socket. Este registro lo utiliza el socket server para almacenar el descriptor y la información del socket como el tipo de conexión, la direccion ip y el puerto de conexion al server.
+
+A continuación se muestra el código del uso de struct:
+
+
 
 ***
 ### _Algoritmos desarrollados_:
 
-* **initBlock()**: Recorre un arreglo de bloques para asignar sus atributos individuales.
-* **Algoritmo de búsqueda secuencial**: Recorre el arreglo de bloques desde la primera posición hasta encontrar el bloque que golpeo la bola para poder eliminarlo, la identificación del bloque a eliminar lo hace mediante un atributo booleano alive, que si esta en false se debe eliminar el bloque.
+* **Algoritmo de búsqueda secuencial**: Recorre el arreglo de bloques desde la primera posición hasta encontrar el bloque que golpeo la bola para poder eliminarlo, la identificación del bloque a eliminar lo hace mediante un atributo booleano alive, que si esta en false se debe eliminar el bloque. La búsqueda secuencial fue necesaria porque el juego no ocupa buscar un bloque específico, sino que necesita revisar cada uno de los bloques en el arreglo para encontrar el que hizo impacto con la bola. 
+
+A continuación se adjunta imagen de la búsqueda secuencial utilizando for:
+
 
 ***
 ### _Problemas encontrados_:
