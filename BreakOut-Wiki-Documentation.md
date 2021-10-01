@@ -24,7 +24,7 @@ Se hará uso de una página de Jira para realizar las gestiones del proyecto. [L
 ***
 ### _Diagrama de clases_:
 
-![Diagrama de clases UML - Crazy Breakout](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Diagrama%20de%20clases%20(1).png)
+![Diagrama de clases UML - Crazy Breakout](https://github.com/juanda0712/Proyecto-1-Breakout-ClientServer/blob/master/Diagrama%20de%20clases.png)
 ***
 
 
